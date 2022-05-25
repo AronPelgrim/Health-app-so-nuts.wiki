@@ -1,4 +1,4 @@
-# So-Nuts: Proces
+# SO-NUTS: Proces
 ## 📄 [Debriefing](https://github.com/AronPelgrim/so-nuts/wiki/Debriefing-SO-NUTS)
 
 ## 🚩 [Globale planning](https://github.com/AronPelgrim/so-nuts/wiki/Globale-planning)
