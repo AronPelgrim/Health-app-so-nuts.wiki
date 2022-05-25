@@ -1,5 +1,3 @@
-# Debriefing SO-NUTS
-
 ## Contactgegevens
 * Bedrijfsnaam:	Chippr
 * Contactpersoon:	Wouter Lem
