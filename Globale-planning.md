@@ -1,9 +1,13 @@
-## Planning
+# Planning
 
-| Planning | |
-|---|---|
-| **Week 1** | Kickoff met de opdrachtgever. Psychologisch onderzoek gebruikers. Eerste start prototype (HTML, CSS opzet). |
-| **Week 2** | |
-| **Week 3** | |
-| **Week 4** | |
-| **Week 5** | |
+## Week 1
+1. Debriefing met de opdrachtgever. 
+2. Opzetten styleguide.
+3. Psychologisch onderzoek gebruikers. 
+4. Eerste start prototype (HTML, CSS opzet).
+
+## Week 2
+1. Concept/prototype bespreken met de opdrachtgever.
+2. Iteratie maken prototype.
+3. Code review.
+4. Design review.
