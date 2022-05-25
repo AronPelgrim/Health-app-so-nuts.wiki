@@ -1,6 +1,6 @@
 # SO-NUTS: Proces
-## 📄 [Debriefing](https://github.com/AronPelgrim/so-nuts/wiki/Debriefing-SO-NUTS)
+### 📄 [Debriefing](https://github.com/AronPelgrim/so-nuts/wiki/Debriefing-SO-NUTS)
 
-## 🚩 [Globale planning](https://github.com/AronPelgrim/so-nuts/wiki/Globale-planning)
+### 🚩 [Globale planning](https://github.com/AronPelgrim/so-nuts/wiki/Globale-planning)
 
-## 🎨 [Styleguide](https://github.com/AronPelgrim/so-nuts/wiki/Styleguide)
+### 🎨 [Styleguide](https://github.com/AronPelgrim/so-nuts/wiki/Styleguide)
