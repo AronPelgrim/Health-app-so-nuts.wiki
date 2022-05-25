@@ -1,15 +1,11 @@
 # Debriefing SO-NUTS
 
 ## Contactgegevens
-Bedrijfsnaam	Chippr
-
-Contactpersoon	Wouter Lem
-
-E-mailadres	office@chippr.dev
-
-Telefoonnummer	+31 6 24 58 23 49
-
-Adres		Kanaalweg 29C, 3526 KM Utrecht
+* Bedrijfsnaam:	Chippr
+Contactpersoon:	Wouter Lem
+E-mailadres:	office@chippr.dev
+Telefoonnummer:	+31 6 24 58 23 49
+Adres:		Kanaalweg 29C, 3526 KM Utrecht
 
 ## Achtergrondinformatie
 SO-NUTS is een Europees samenwerkingsverband van experts op het gebied van voeding, beweging, eHealth, sarcopenie, obesitas en sarcopenie obesitas. Met SO-NUTS leveren onderzoekers een belangrijke bijdrage aan de (internationale) kennis over de preventie van sarcopene obesitas bij groeiende groepen ouderen. SO-NUTS wordt uitgevoerd door de onderzoeksgroep "People in Motion" binnen de HvA. People in Movement is een samenwerking tussen de drie HvA-opleidingen (FG), Bewegen, Sport en Voeding (FBSV), Digitale Media en de Creatieve Industrie (FDMCI).
