@@ -3,7 +3,7 @@
 ## Week 1
 1. Debriefing met de opdrachtgever. 
 2. Opzetten styleguide.
-3. Psychologisch onderzoek gebruikers. 
+3. Onderzoek voor psychologische principes voor het concept. 
 4. Eerste start prototype (HTML, CSS opzet).
 
 ## Week 2
