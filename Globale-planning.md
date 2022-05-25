@@ -11,3 +11,4 @@
 2. Iteratie maken prototype.
 3. Code review.
 4. Design review.
+5. Interview met de doelgroep.
