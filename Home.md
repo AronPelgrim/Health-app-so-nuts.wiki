@@ -4,3 +4,5 @@
 ### 🚩 [Globale planning](https://github.com/AronPelgrim/so-nuts/wiki/Globale-planning)
 
 ### 🎨 [Styleguide](https://github.com/AronPelgrim/so-nuts/wiki/Styleguide)
+
+### 🧱 [Principes](https://github.com/AronPelgrim/so-nuts/wiki/Psychologische-principes)
