@@ -1,4 +1,4 @@
-# principes
+# Principes
 Om te onderzoeken hoe ik de gebruiker de beste ervaring kan geven in de app, en om de gebruiker ook het beste vast te houden in de app, heb ik onderzoek gedaan naar een aantal psychologische principes die ik in de app kan gaan verwerken. 
 
 ## Negativity Bias
