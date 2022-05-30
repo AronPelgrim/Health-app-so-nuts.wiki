@@ -5,4 +5,4 @@
 
 ### 🎨 [Styleguide](https://github.com/AronPelgrim/so-nuts/wiki/Styleguide)
 
-### 🧱 [Principes](https://github.com/AronPelgrim/so-nuts/wiki/Psychologische-principes)
+### 🧱 [Psychologische principes](https://github.com/AronPelgrim/so-nuts/wiki/Psychologische-principes)
