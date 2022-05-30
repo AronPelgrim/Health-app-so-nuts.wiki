@@ -20,3 +20,8 @@ Dit kan ik gebruiken om feiten over diëten/bewegen en het lichaam op een verhaa
 Op het moment dat iemand een negatief gevoel of ervaring opschrijft of uitspreekt, zakt het negatieve gevoel wat eraan hangt aanzienlijk.
 
 Ik kan dit gebruiken door de gebruiker de mogelijkheid te geven om een soort journal bij te houden, met hoe de progressie met het gezond worden gaat.
+
+## Endowment effect
+Als iemand iets bezit of een gevoel van eigendom hebt, ga je datgene irrationeel meer gaat waarderen dan dat het eigenlijk waard is.
+
+Dit kan ik opnieuw gebruiken voor gamification, ik kan zorgen dat de gebruiker iets zal gaan opbouwen in de app, hoe meer progressie de gebruiker maakt. Zo zal de gebruiker het gevoel van bezit gaan krijgen en dit niet willen kwijtraken.
