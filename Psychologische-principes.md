@@ -15,3 +15,8 @@ Ik kan dit gebruiken door gamification toe te passen in het concept, waarbij de 
 Mensen onthouden verhalen beter dan alleen feiten. Bij mensen worden spiegelneuronen geactiveerd tijdens het horen of lezen van een verhaal. Het brein wordt dan actief op precies dezelfde manier als wanneer je het zelf meemaakt.
 
 Dit kan ik gebruiken om feiten over diëten/bewegen en het lichaam op een verhaal achtige manier te presenteren, in plaats van puur alleen de feiten.
+
+## Selflabeling
+Op het moment dat iemand een negatief gevoel of ervaring opschrijft of uitspreekt, zakt het negatieve gevoel wat eraan hangt aanzienlijk.
+
+Ik kan dit gebruiken door de gebruiker de mogelijkheid te geven om een soort journal bij te houden, met hoe de progressie met het gezond worden gaat.
