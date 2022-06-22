@@ -1,5 +1,5 @@
 # Inhoud
-## 🎨 [Design Rationale](https://github.com/AronPelgrim/so-nuts/wiki/Design-rationale)
+# 🎨 [Design Rationale](https://github.com/AronPelgrim/so-nuts/wiki/Design-rationale)
 1. [Debriefing](https://github.com/AronPelgrim/so-nuts/wiki/Design-Rationale#debriefing)
 2. [Probleem definitie](https://github.com/AronPelgrim/so-nuts/wiki/Design-Rationale#probleem-definitie)
 3. [De oplossing](https://github.com/AronPelgrim/so-nuts/wiki/Design-Rationale#de-oplossing)
