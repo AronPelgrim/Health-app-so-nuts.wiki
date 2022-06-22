@@ -31,3 +31,48 @@ Tot slot komt de gebruiker op het dashboard scherm, hier krijgt de gebruiker zij
 <img width="260" alt="image" src="https://user-images.githubusercontent.com/74137185/175019341-2a5d6bd3-63b1-454f-a765-a8b429b477f9.png">
 
 # Uitleg code
+### API
+Om de intake vragen binnen te halen heb ik de API van Chippr kunnen gebruiken. Dit heb ik serverside gedaan met node-fetch.
+
+```javascript
+app.get('/intake', (req, res) => {
+  fetchJson(`https://fhir.mibplatform.nl/api/Questionnaires/2`)
+  .then(function (jsonData) {
+    res.render('intake', {
+      data: jsonData
+    })
+  })
+})
+```
+
+Vervolgens heb ik deze data met een ```foreach``` in EJS dynamisch kunnen laten genereren. Verder heb ik met een ```if statement``` de open vragen, meerkeuze vragen en meerkeuze vragen met meerdere antwoorden mogelijk kunnen onderscheiden.
+```html
+<% data.forEach(function(intakeData) { %>
+                    <% if (intakeData.type == null) { %>
+                        <fieldset id="<%- intakeData.id %>" class="fieldset">
+                            <label for="<%- intakeData.id %>"><%- intakeData.text %> </label><br>
+                            <input type="text" id="<%- intakeData.id %>" name="inputvalue" required><br>
+                        </fieldset>
+                    <% } else if (intakeData.type == "multiChoice") { %>
+                        <fieldset id="<%- intakeData.id %>" class="fieldset">
+                            <label for="<%- intakeData.id %>"><%- intakeData.text %> </label><br>
+                            <div>
+                                <% for( let i = 0; i < intakeData.answerOptions.length; i++ ) { %>
+                                    <input type="radio" id="<%- intakeData.answerOptions[i].id %>" name="inputvalue" value="<%- intakeData.answerOptions[i].text %>">
+                                    <label for="<%- intakeData.answerOptions[i].id %>"><%- intakeData.answerOptions[i].text %></label><br>
+                                <% } %>
+                            </div>
+                        </fieldset>
+                    <% } else if (intakeData.type == "multiOpenChoice") { %>
+                        <fieldset id="<%- intakeData.id %>" class="fieldset">
+                            <label for="<%- intakeData.id %>"><%- intakeData.text %> </label><br>
+                            <div>
+                                <% for( let i = 0; i < intakeData.answerOptions.length; i++ ) { %>
+                                    <input type="checkbox" id="<%- intakeData.answerOptions[i].id %>" name="inputvalue" value="<%- intakeData.answerOptions[i].text %>">
+                                    <label for="<%- intakeData.answerOptions[i].id %>"><%- intakeData.answerOptions[i].text %></label><br>
+                                <% } %>
+                            </div>
+                        </fieldset>
+                    <% } %>                    
+                <% }) %>
+```
