@@ -50,7 +50,7 @@ Als iemand iets bezit of een gevoel van eigendom hebt, ga je datgene irrationeel
 
 Dit kan ik opnieuw gebruiken voor gamification, ik kan zorgen dat de gebruiker iets zal gaan opbouwen in de app, hoe meer progressie de gebruiker maakt. Zo zal de gebruiker het gevoel van bezit gaan krijgen en dit niet willen kwijtraken.
 
-# Feedback opdrachtgever
+## Feedback opdrachtgever
 1. Ik moet ervoor zorgen dat ik mentoring in de app zal gaan verwerken.
 2. Goed als de gebruiker tips zal ontvangen van experts.
 3. Manieren bedenken om mensen te prikkelen met gedrag interventies.
