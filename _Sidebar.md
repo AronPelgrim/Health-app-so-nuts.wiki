@@ -1,9 +1,9 @@
 # Inhoud
 ## 🎨 [Design Rationale](https://github.com/AronPelgrim/so-nuts/wiki/Design-rationale)
-### 1. Debriefing
-### 2. Probleem definitie
-### 3. De oplossing
-### 4. Uitleg code
+1. Debriefing
+2. Probleem definitie
+3. De oplossing
+4. Uitleg code
 
 ### :book: [Product Biografie](https://github.com/AronPelgrim/so-nuts/wiki/Product-Biografie)
 
