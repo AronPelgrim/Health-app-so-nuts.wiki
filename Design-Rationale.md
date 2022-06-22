@@ -32,7 +32,7 @@ Tot slot komt de gebruiker op het dashboard scherm, hier krijgt de gebruiker zij
 
 # Uitleg code
 ### API
-Om de intake vragen binnen te halen heb ik de API van Chippr kunnen gebruiken. Dit heb ik serverside gedaan met node-fetch.
+Om de intake vragen binnen te halen heb ik de API van Chippr kunnen gebruiken. Dit heb ik serverside gedaan met ```node-fetch```.
 
 ```javascript
 app.get('/intake', (req, res) => {
