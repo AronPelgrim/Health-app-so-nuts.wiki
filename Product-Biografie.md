@@ -18,6 +18,9 @@ In deze eerste week hadden we gelijk een ontmoeting met de opdrachtgever. Tijden
 11. Het is goed om zelf nog onderzoek te doen naar de doelgroep en psychologie.
 12. Omdat het een oudere doelgroep is moeten we letten op contrast.
 
+## Planning
+Ik wil de aankomende week direct beginnen aan het prototype en dan met name de vragenlijst. Ik kan dan gaandeweg kijken welk design het beste zal passen bij de doelgroep. Op deze manier kan ik die stijl doorvoeren in de hele app en kan ik het ontwerpfase een beetje overslaan, omdat we niet al te veel tijd hebben. Verder wil ik onderzoek doen naar welke psychologische principes ik kan gebruiken in de app om zo de gebruiker zo goed mogelijk te stimuleren om de app te blijven gebruiken.
+
 # Week 2
 
 # Week 3
