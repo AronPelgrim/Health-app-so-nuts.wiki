@@ -7,4 +7,4 @@
 
 # De oplossing
 
-# De code
+# Uitleg code
