@@ -77,6 +77,7 @@ Vervolgens heb ik deze data met een ```foreach``` in EJS dynamisch kunnen laten 
                 <% }) %>
 ```
 
+### Intake
 Om de intake op te delen in één vraag per pagina, heb ik met JavaScript en aantal functies gemaakt die ervoor zorgen dat er één vraag per keer de ```class visible``` krijgt. 
 ```javascript
 let count = 0
@@ -111,3 +112,5 @@ const showPrev = () => {
   themeColor()
 }
 ```
+
+### Tamagotchi
