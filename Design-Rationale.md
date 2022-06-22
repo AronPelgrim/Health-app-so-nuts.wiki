@@ -23,7 +23,7 @@ Als de gebruiker deze richtlijnen heeft aangevinkt, komt er een nieuw scherm waa
 
 <img width="260" alt="image" src="https://user-images.githubusercontent.com/74137185/175017146-a6923df7-90e3-41a1-81f2-ffc06ef9ab2e.png">
 
-Tot slot komt de gebruiker op het dashboard scherm, hier krijgt de gebruiker zijn avatar te zien, die hij/zij fitter kan maken in die week. De gebruiker kan dit doen door de doelen te voltooien, maar, als er te weinig doelen worden behaald, kan de avatar ook weer minder fit worden. Verder kan de gebruiker dus de doelen van die dag zien, zowel voltooid als nog niet voltooid. De gebruiker kan de nog niet voltooide doelen aanvinken. Verder krijgt de gebruiker een tip van een expert te zien en kunnen er notities worden toegevoegd.
+Tot slot komt de gebruiker op het dashboard scherm, hier krijgt de gebruiker zijn tamagotchi te zien, die hij/zij fitter kan maken in die week. De gebruiker kan dit doen door de doelen te voltooien, maar, als er te weinig doelen worden behaald, kan de tamagotchi ook weer minder fit worden. Verder kan de gebruiker dus de doelen van die dag zien, zowel voltooid als nog niet voltooid. De gebruiker kan de nog niet voltooide doelen aanvinken. Verder krijgt de gebruiker een tip van een expert te zien en kunnen er notities worden toegevoegd.
 
 <img width="260" alt="Schermafbeelding 2022-06-22 101945" src="https://user-images.githubusercontent.com/74137185/174980179-132170bd-080d-4752-86fb-7d606c5706c2.png">
 <img width="260" alt="image" src="https://user-images.githubusercontent.com/74137185/175018855-7b55b4f7-65e2-40ff-ba36-e2d83619e2b1.png">
@@ -78,7 +78,7 @@ Vervolgens heb ik deze data met een ```foreach``` in EJS dynamisch kunnen laten 
 ```
 
 ## Intake
-Om de intake op te delen in één vraag per pagina, heb ik met JavaScript en aantal functies gemaakt die ervoor zorgen dat er één vraag per keer de ```class visible``` krijgt. 
+Om de intake op te delen in één vraag per pagina, heb ik met JavaScript en aantal functies gemaakt die ervoor zorgen dat er één vraag per keer de ```class visible``` krijgt. Ook wordt er gekeken naar wat voor onderwerp de vraag heeft, op basis daarvan wordt de theme color verandert. Als de gebruiker bij de eerste vraag is wordt de vorige button weggehaald, en als de gebruiker bij de laatste vraag is wordt de submit knop getoond.
 ```javascript
 let count = 0
 
@@ -114,3 +114,43 @@ const showPrev = () => {
 ```
 
 ## Tamagotchi
+Tot slot wil ik een klein stukje van de code van de tamagotchi laten zien. Bij de onderstaande functie wordt er gekeken welke mood de tamagtochi heeft. Zo kan er gekeken worden welke state van de tamagotchi moet worden laten zien. De mood wordt bepaald door het fitnesslevel, die bij de functie verlaagd wordt. Dit gebeurt elke seconde door een ```setInterval```. Om het fitnesslevel te verhogen, moet de gebruiker de challenges voltooien. Zo wordt de tamagotchi als het ware fitter.
+```javascript
+const stand = () => {
+    if (levend == true) {
+        fitness = fitness - 10;
+    }
+
+    if (fitness > 400) {
+        mood = 1;
+        huidigeStand.textContent = "Fitness: " + (fitness)
+    }
+    if (fitness < 400) {
+        mood = 2;
+        huidigeStand.textContent = "Fitness: " + (fitness)
+    }
+    if (fitness < 200) {
+        mood = 3;
+        huidigeStand.textContent = "Fitness: " + (fitness)
+    }
+    if (fitness == 0) {
+        mood = 4;
+    }
+
+    if (mood === 1) {
+        document.querySelector("img").src = "images/" + vrolijk[welkPoppetje]
+    }
+    if (mood === 2) {
+        document.querySelector("img").src = "images/" + neutraal[welkPoppetje]
+    }
+    if (mood === 3) {
+        document.querySelector("img").src = "images/" + humeurig[welkPoppetje]
+    }
+    if (mood === 4) {
+        document.querySelector("img").src = "images/" + dood[welkPoppetje]
+        levend = false
+    }
+} 
+```
+
+
