@@ -13,3 +13,7 @@
 4. Week 5
 
 ## :man: [Reflectie](https://github.com/AronPelgrim/so-nuts/wiki/Reflectie)
+1. CSS to the rescue
+2. Web App from scratch
+3. Progressive Web Apps
+4. Human Centered Design
