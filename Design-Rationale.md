@@ -11,8 +11,14 @@ Om dit probleem op te kunnen lossen, heb ik gekeken naar verschillende concepten
 
 Zo begint de app met de intake die drie onderwerpen bevat; persoonlijke vragen, vragen over voeding en vragen over beweging.
 
-<img width="250" alt="image" src="https://user-images.githubusercontent.com/74137185/175015629-5f615915-10fb-43dd-a657-406225550390.png">
+<img width="260" alt="image" src="https://user-images.githubusercontent.com/74137185/175015629-5f615915-10fb-43dd-a657-406225550390.png">
 
 Vervolgens komen uit deze vragen een lijst met resultaten. Aan deze lijst kan de gebruiker zien of hij/zij voldoet aan deze richtlijnen. Vervolgens kan de gebruiker drie van deze richtlijnen aanvinken om zich op te focussen.
+
+<img width="260" alt="image" src="https://user-images.githubusercontent.com/74137185/175016337-4705c536-adfd-446d-8ab8-56fb9acd7a7d.png">
+
+Als de gebruiker deze richtlijnen heeft aangevinkt, komt er een nieuw scherm waarbij de gebruiker de doelen van die dag kan selecteren, maar ook zelf kan opstellen. Zo worden de richtlijnen opgedeeld in kleine doelen, wat wel zo gemakkelijk is voor de gebruiker.
+
+<img width="260" alt="image" src="https://user-images.githubusercontent.com/74137185/175017146-a6923df7-90e3-41a1-81f2-ffc06ef9ab2e.png">
 
 # Uitleg code
