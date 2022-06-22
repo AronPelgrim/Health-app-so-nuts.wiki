@@ -1,8 +1,6 @@
-# SO-NUTS: Proces
-### 📄 [Design rationale](https://github.com/AronPelgrim/so-nuts/wiki/Debriefing-SO-NUTS)
+# Inhoud
+### 🎨 [Design Rationale](https://github.com/AronPelgrim/so-nuts/wiki/Design-rationale)
 
-### 🚩 [Globale planning](https://github.com/AronPelgrim/so-nuts/wiki/Globale-planning)
+### :book: [Product Biografie]()
 
-### 🎨 [Styleguide](https://github.com/AronPelgrim/so-nuts/wiki/Styleguide)
-
-### 🧱 [Psychologische principes](https://github.com/AronPelgrim/so-nuts/wiki/Psychologische-principes)
+###  :man: [Reflectie]()
