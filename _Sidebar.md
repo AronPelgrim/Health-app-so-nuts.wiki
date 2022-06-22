@@ -1,5 +1,5 @@
 <details>
-<summary># Inhoud</summary>
+<summary> # Inhoud</summary>
 ## 🎨 [Design Rationale](https://github.com/AronPelgrim/so-nuts/wiki/Design-rationale)
 ### 1. Debriefing
 ### 2. Probleem definitie
