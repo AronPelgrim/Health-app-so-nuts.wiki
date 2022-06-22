@@ -5,11 +5,11 @@
 3. De oplossing
 4. Uitleg code
 
-### :book: [Product Biografie](https://github.com/AronPelgrim/so-nuts/wiki/Product-Biografie)
+## :book: [Product Biografie](https://github.com/AronPelgrim/so-nuts/wiki/Product-Biografie)
 1. Week 1
 2. Week 2
 3. Week 3
 4. Week 4
 4. Week 5
 
-###  :man: [Reflectie](https://github.com/AronPelgrim/so-nuts/wiki/Reflectie)
+## :man: [Reflectie](https://github.com/AronPelgrim/so-nuts/wiki/Reflectie)
