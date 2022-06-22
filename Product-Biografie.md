@@ -22,7 +22,7 @@ In deze eerste week hadden we gelijk een ontmoeting met de opdrachtgever. Tijden
 Ik wil de aankomende week direct beginnen aan het prototype en dan met name de vragenlijst. Ik kan dan gaandeweg kijken welk design het beste zal passen bij de doelgroep. Op deze manier kan ik die stijl doorvoeren in de hele app en kan ik het ontwerpfase een beetje overslaan, omdat we niet al te veel tijd hebben. Verder wil ik onderzoek doen naar welke psychologische principes ik kan gebruiken in de app om zo de gebruiker zo goed mogelijk te stimuleren om de app te blijven gebruiken.
 
 # Week 2
-## Psychologische principes
+## Onderzoek psychologische principes
 Om te onderzoeken hoe ik de gebruiker de beste ervaring kan geven in de app, en om de gebruiker ook het beste vast te houden in de app, heb ik onderzoek gedaan naar een aantal psychologische principes die ik in de app kan gaan verwerken. 
 
 ### Negativity Bias
@@ -51,7 +51,15 @@ Als iemand iets bezit of een gevoel van eigendom hebt, ga je datgene irrationeel
 Dit kan ik opnieuw gebruiken voor gamification, ik kan zorgen dat de gebruiker iets zal gaan opbouwen in de app, hoe meer progressie de gebruiker maakt. Zo zal de gebruiker het gevoel van bezit gaan krijgen en dit niet willen kwijtraken.
 
 # Feedback opdrachtgever
-
+1. Ik moet ervoor zorgen dat ik mentoring in de app zal gaan verwerken.
+2. Goed als de gebruiker tips zal ontvangen van experts.
+3. Manieren bedenken om mensen te prikkelen met gedrag interventies.
+4. Geen harde feiten gebruiken, maar meer inspireren.
+5. Bij de intake vragen; verschillende thema's gebruiken voor de verschillende vraag onderwerpen.
+6. Er moet onderscheid zijn in het ontwerp bij de vorige en volgende buttons.
+7. Oppassen met te veel animaties, maak dit subtieler.
+8. Het is een goed idee om een vorm van gamification te gebruiken.
+9. Leuk om een soort kleine easter egg te laten zien op elke pagina.
 
 # Week 3
 
