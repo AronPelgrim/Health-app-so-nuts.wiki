@@ -27,7 +27,7 @@ Tot slot komt de gebruiker op het dashboard scherm, hier krijgt de gebruiker zij
 
 <img width="260" alt="Schermafbeelding 2022-06-22 101945" src="https://user-images.githubusercontent.com/74137185/174980179-132170bd-080d-4752-86fb-7d606c5706c2.png">
 <img width="260" alt="image" src="https://user-images.githubusercontent.com/74137185/175018855-7b55b4f7-65e2-40ff-ba36-e2d83619e2b1.png">
-<img width="261" alt="image" src="https://user-images.githubusercontent.com/74137185/175019244-866316d6-6755-4112-b052-39e0849a0c43.png">
+<img width="262" alt="image" src="https://user-images.githubusercontent.com/74137185/175019244-866316d6-6755-4112-b052-39e0849a0c43.png">
 <img width="260" alt="image" src="https://user-images.githubusercontent.com/74137185/175019341-2a5d6bd3-63b1-454f-a765-a8b429b477f9.png">
 
 # Uitleg code
