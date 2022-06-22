@@ -76,3 +76,38 @@ Vervolgens heb ik deze data met een ```foreach``` in EJS dynamisch kunnen laten 
                     <% } %>                    
                 <% }) %>
 ```
+
+Om de intake op te delen in één vraag per pagina, heb ik met JavaScript en aantal functies gemaakt die ervoor zorgen dat er één vraag per keer de ```class visible``` krijgt. 
+```javascript
+let count = 0
+
+const hideAll = () => fieldsets.forEach( q => q.classList.remove("visible") )
+
+const showNext = () => {
+    prevBtn.style.display = 'block'
+    if(count < total-1){
+        count++
+    }
+    if(count == total -1) {
+        nextBtn.style.display = 'none'
+    }
+  hideAll()
+  fieldsets[count].classList.add("visible")
+
+  themeColor()
+}
+
+const showPrev = () => {
+    nextBtn.style.display = 'block'
+    if(count > 0) {
+        count--
+    }
+    if(count == 0) {
+        prevBtn.style.display = 'none'
+    }
+  hideAll()
+  fieldsets[count].classList.add("visible")
+
+  themeColor()
+}
+```
