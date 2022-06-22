@@ -13,7 +13,7 @@
 4. [Week 5](https://github.com/AronPelgrim/so-nuts/wiki/Product-Biografie#week-5)
 
 ## :man: [Reflectie](https://github.com/AronPelgrim/so-nuts/wiki/Reflectie)
-1. CSS to the rescue
-2. Web App from scratch
-3. Progressive Web Apps
-4. Human Centered Design
+1. [CSS to the rescue](https://github.com/AronPelgrim/so-nuts/wiki/Reflectie#css-to-the-rescue)
+2. [Web App from scratch](https://github.com/AronPelgrim/so-nuts/wiki/Reflectie#web-app-from-scratch)
+3. [Progressive Web Apps](https://github.com/AronPelgrim/so-nuts/wiki/Reflectie#progressive-web-apps)
+4. [Human Centered Design](https://github.com/AronPelgrim/so-nuts/wiki/Reflectie#human-centered-design)
