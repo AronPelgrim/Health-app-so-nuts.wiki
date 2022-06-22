@@ -17,8 +17,15 @@ Vervolgens komen uit deze vragen een lijst met resultaten. Aan deze lijst kan de
 
 <img width="260" alt="image" src="https://user-images.githubusercontent.com/74137185/175016337-4705c536-adfd-446d-8ab8-56fb9acd7a7d.png">
 
-Als de gebruiker deze richtlijnen heeft aangevinkt, komt er een nieuw scherm waarbij de gebruiker de doelen van die dag kan selecteren, maar ook zelf kan opstellen. Zo worden de richtlijnen opgedeeld in kleine doelen, wat wel zo gemakkelijk is voor de gebruiker.
+Als de gebruiker deze richtlijnen heeft aangevinkt, komt er een nieuw scherm waarbij de gebruiker de doelen van die dag kan selecteren, maar ook zelf kan opstellen. Zo worden de richtlijnen opgedeeld in kleine doelen, wat wel zo makkelijk is voor de gebruiker.
 
 <img width="260" alt="image" src="https://user-images.githubusercontent.com/74137185/175017146-a6923df7-90e3-41a1-81f2-ffc06ef9ab2e.png">
+
+Tot slot komt de gebruiker op het dashboard scherm, hier krijgt de gebruiker zijn avatar te zien, die hij/zij fitter kan maken in die week. De gebruiker kan dit doen door de doelen te voltooien, maar, als er te weinig doelen worden behaald, kan de avatar ook weer minder fit worden. Verder kan de gebruiker dus de doelen van die dag zien, zowel voltooid als nog niet voltooid. De gebruiker kan de nog niet voltooide doelen aanvinken. Verder krijgt de gebruiker een tip van een expert te zien en kunnen er notities worden toegevoegd.
+
+<img width="260" alt="Schermafbeelding 2022-06-22 101945" src="https://user-images.githubusercontent.com/74137185/174980179-132170bd-080d-4752-86fb-7d606c5706c2.png">
+<img width="260" alt="image" src="https://user-images.githubusercontent.com/74137185/175018855-7b55b4f7-65e2-40ff-ba36-e2d83619e2b1.png">
+<img width="260" alt="image" src="https://user-images.githubusercontent.com/74137185/175019000-b1ab2b3b-4e98-43f3-aebc-60b1e8ecf657.png">
+
 
 # Uitleg code
