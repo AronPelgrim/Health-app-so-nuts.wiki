@@ -12,6 +12,8 @@ Om dit probleem op te kunnen lossen, heb ik gekeken naar verschillende concepten
 Zo begint de app met de intake die drie onderwerpen bevat; persoonlijke vragen, vragen over voeding en vragen over beweging.
 
 <img width="260" alt="image" src="https://user-images.githubusercontent.com/74137185/175015629-5f615915-10fb-43dd-a657-406225550390.png">
+<img width="260" alt="image" src="https://user-images.githubusercontent.com/74137185/175019826-7c4e7cab-3344-4f09-bbc9-46941c20d76b.png">
+<img width="260" alt="image" src="https://user-images.githubusercontent.com/74137185/175019949-7d5cb019-5c63-4acf-bd97-a255533baed3.png">
 
 Vervolgens komen uit deze vragen een lijst met resultaten. Aan deze lijst kan de gebruiker zien of hij/zij voldoet aan deze richtlijnen. Vervolgens kan de gebruiker drie van deze richtlijnen aanvinken om zich op te focussen.
 
