@@ -61,6 +61,9 @@ Dit kan ik opnieuw gebruiken voor gamification, ik kan zorgen dat de gebruiker i
 8. Het is een goed idee om een vorm van gamification te gebruiken.
 9. Leuk om een soort kleine easter egg te laten zien op elke pagina.
 
+## Planning
+Ik wil de aankomende week een concept uitwerken die uniek is voor dit project en de doelgroep. Uit het feedback gesprek is gekomen dat het een leuk idee is om gamification te gebruiken dus dat wil ik kan ook op één of andere manier verwerken in het concept. Verder wil ik aan de backend werken om de API voor de intake vragen werkend te krijgen. Die heb ik nu namelijk hardcoded erin staan.
+
 # Week 3
 
 # Week 4 
