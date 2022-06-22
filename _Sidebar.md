@@ -5,6 +5,6 @@
 ### 3. De oplossing
 ### 4. Uitleg code
 
-### :book: [Product Biografie]()
+### :book: [Product Biografie](https://github.com/AronPelgrim/so-nuts/wiki/Product-Biografie)
 
-###  :man: [Reflectie]()
+###  :man: [Reflectie](https://github.com/AronPelgrim/so-nuts/wiki/Reflectie)
