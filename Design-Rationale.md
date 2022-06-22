@@ -31,7 +31,7 @@ Tot slot komt de gebruiker op het dashboard scherm, hier krijgt de gebruiker zij
 <img width="260" alt="image" src="https://user-images.githubusercontent.com/74137185/175019341-2a5d6bd3-63b1-454f-a765-a8b429b477f9.png">
 
 # Uitleg code
-### API
+## API
 Om de intake vragen binnen te halen heb ik de API van Chippr kunnen gebruiken. Dit heb ik serverside gedaan met ```node-fetch```.
 
 ```javascript
@@ -77,7 +77,7 @@ Vervolgens heb ik deze data met een ```foreach``` in EJS dynamisch kunnen laten 
                 <% }) %>
 ```
 
-### Intake
+## Intake
 Om de intake op te delen in één vraag per pagina, heb ik met JavaScript en aantal functies gemaakt die ervoor zorgen dat er één vraag per keer de ```class visible``` krijgt. 
 ```javascript
 let count = 0
@@ -113,4 +113,4 @@ const showPrev = () => {
 }
 ```
 
-### Tamagotchi
+## Tamagotchi
