@@ -85,5 +85,15 @@ Na de design-review met Koop ben ik op een globaal concept gekomen. Ik wil een s
 Ik ga de komende week snel beginnen aan het dashboard en eigenlijk alle stappen die na de intake komen. Tijdens het coachgesprek ben ik erachter gekomen dat, door onder andere wat vertraging van de API vanuit Chippr, ik eigenlijk iets te veel ben blijven hangen bij het intake gedeelte van de app. Er zijn nog maar twee weken te gaan en die ga ik gebruiken om de rest van de app te bouwen. Zodra dit klaar is wil ik een gebruikerstest uitvoeren om te kijken waar ik kan verbeteren.
 
 # Week 4 
+## Bevindingen gesprek opdrachtgever
+1. Na de intake krijg je richtlijnen te zien en waar de gebruiker staat in die richtlijnen.
+2. De doelen moeten worden aangemaakt aan de hand van de richtlijnen.
+3. De gebruiker moet uit 3 hoofdonderwerpen kiezen van die richtlijnen.
+4. De gebruiker moet kleinere doelen kunnen maken aan de hand van die richtlijnen.
+5. Een doel moet aan een dag van de week gekoppeld kunnen worden.
+6. Handig als de gebruiker een doel met terugwerkende kracht kan aanvinken.
+7. De gebruiker moet een doel ook kunne cancelen, wat als er een doel niet is behaald.
+8. Een idee is om een scherm te zien te krijgen welke doelen de gebruiker vandaag wil behalen.
+9. Goed idee om de gebruiker zelf notities toe te kunnen laten voegen aan de dag.
 
 # Week 5
