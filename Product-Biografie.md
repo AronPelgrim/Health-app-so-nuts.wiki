@@ -110,12 +110,11 @@ De vijfde week wil ik gaan gebruiken om zo vroeg mogelijk de laatste feedbackpun
 
 ## Uiteindelijke schetsen tamagotchi
 Omdat ik natuurlijk niet de gebruikers die zelf niet helemaal fit zijn wil beledigen, heb ik besloten om de schetsen van de tamagotchi iets aan te passen. Hieronder zijn de uiteindelijke schetsen te zien.
-![ch1_st1](https://user-images.githubusercontent.com/74137185/175378321-255d2789-68ff-44c9-a5d1-1ffff603a084.png)
-![ch1_st2](https://user-images.githubusercontent.com/74137185/175378323-4361320e-81e5-48f7-9d7c-2e22e77ae02b.png)
-![ch1_st3](https://user-images.githubusercontent.com/74137185/175378325-807b00e0-76fb-4f38-8d7b-9598ed2f9be4.png)
-![ch1_st4](https://user-images.githubusercontent.com/74137185/175378329-0f53104b-79d0-4313-973f-b42c94c5e19e.png)
-![ch2_st1](https://user-images.githubusercontent.com/74137185/175378331-599c7765-0b7c-41ae-95e4-39258dc4b375.png)
-![ch2_st2](https://user-images.githubusercontent.com/74137185/175378334-f690bd43-0acc-4258-b9fb-a59dbb19b0f1.png)
-![ch2_st3](https://user-images.githubusercontent.com/74137185/175378337-d5a3102d-d4c8-47b9-8aee-2e55c1569c34.png)
-![ch2_st4](https://user-images.githubusercontent.com/74137185/175378338-581d92b4-14dd-4cfb-baf0-20ed11974b4b.png)
-
+<img width="210" alt="image" src="https://user-images.githubusercontent.com/74137185/175378321-255d2789-68ff-44c9-a5d1-1ffff603a084.png">
+<img width="210" alt="image" src="https://user-images.githubusercontent.com/74137185/175378323-4361320e-81e5-48f7-9d7c-2e22e77ae02b.png">
+<img width="210" alt="image" src="https://user-images.githubusercontent.com/74137185/175378325-807b00e0-76fb-4f38-8d7b-9598ed2f9be4.png">
+<img width="210" alt="image" src="https://user-images.githubusercontent.com/74137185/175378329-0f53104b-79d0-4313-973f-b42c94c5e19e.png">
+<img width="210" alt="image" src="https://user-images.githubusercontent.com/74137185/175378331-599c7765-0b7c-41ae-95e4-39258dc4b375.png">
+<img width="210" alt="image" src="https://user-images.githubusercontent.com/74137185/175378334-f690bd43-0acc-4258-b9fb-a59dbb19b0f1.png">
+<img width="210" alt="image" src="https://user-images.githubusercontent.com/74137185/175378337-d5a3102d-d4c8-47b9-8aee-2e55c1569c34.png">
+<img width="210" alt="image" src="https://user-images.githubusercontent.com/74137185/175378338-581d92b4-14dd-4cfb-baf0-20ed11974b4b.png">
