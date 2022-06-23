@@ -96,4 +96,14 @@ Ik ga de komende week snel beginnen aan het dashboard en eigenlijk alle stappen 
 8. Een idee is om een scherm te zien te krijgen welke doelen de gebruiker vandaag wil behalen.
 9. Goed idee om de gebruiker zelf notities toe te kunnen laten voegen aan de dag.
 
+## Planning 
+De vijfde week wil ik gaan gebruiken om zo vroeg mogelijk de laatste feedbackpunten door te voeren in de app en om daarna op tijd beginnen met de documentatie.
+
 # Week 5
+## Bevindingen gesprek opdrachtgever
+1. De gebruiker moet zelf doelen toe kunnen voegen.
+2. De 3 hoofddoelen moeten terug gezien kunnen worden in het dashboard.
+3. Wel goed voor de gebruiker om voorbeelden van doelen te kunnen zien.
+4. Bij de resultatenpagina moet er onderscheid zijn in voeding en bewegen.
+5. De slecht gescoorde onderwerpen moeten bovenaan staan, de beste onderaan.
+6. De specifieke getallen van de richtlijnen hoeven niet te zien zijn, alleen of de gebruiker goed of slecht scoort.
