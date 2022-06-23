@@ -14,7 +14,7 @@
 
 ## :man: [Reflectie](https://github.com/AronPelgrim/so-nuts/wiki/Reflectie)
 1. [CSS to the Rescue](https://github.com/AronPelgrim/so-nuts/wiki/Reflectie#css-to-the-rescue)
-2. [Web Apps from Scratch](https://github.com/AronPelgrim/so-nuts/wiki/Reflectie#web-app-from-scratch)
+2. [Web Apps from Scratch](https://github.com/AronPelgrim/so-nuts/wiki/Reflectie#web-apps-from-scratch)
 3. [Progressive Web Apps](https://github.com/AronPelgrim/so-nuts/wiki/Reflectie#progressive-web-apps)
 4. [Browser Technologies](https://github.com/AronPelgrim/so-nuts/wiki/Reflectie#browser-technologies)
 5. [Real Time web](https://github.com/AronPelgrim/so-nuts/wiki/Reflectie#real-time-web)
