@@ -110,6 +110,7 @@ De vijfde week wil ik gaan gebruiken om zo vroeg mogelijk de laatste feedbackpun
 
 ## Uiteindelijke schetsen tamagotchi
 Omdat ik natuurlijk niet de gebruikers die zelf niet helemaal fit zijn wil beledigen, heb ik besloten om de schetsen van de tamagotchi iets aan te passen. Hieronder zijn de uiteindelijke schetsen te zien.
+
 <img width="210" alt="image" src="https://user-images.githubusercontent.com/74137185/175378321-255d2789-68ff-44c9-a5d1-1ffff603a084.png">
 <img width="210" alt="image" src="https://user-images.githubusercontent.com/74137185/175378323-4361320e-81e5-48f7-9d7c-2e22e77ae02b.png">
 <img width="210" alt="image" src="https://user-images.githubusercontent.com/74137185/175378325-807b00e0-76fb-4f38-8d7b-9598ed2f9be4.png">
