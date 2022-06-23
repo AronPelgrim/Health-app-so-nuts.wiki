@@ -65,6 +65,12 @@ Dit kan ik opnieuw gebruiken voor gamification, ik kan zorgen dat de gebruiker i
 Ik wil de aankomende week een concept uitwerken die uniek is voor dit project en de doelgroep. Uit het feedback gesprek is gekomen dat het een leuk idee is om gamification te gebruiken dus dat wil ik kan ook op één of andere manier verwerken in het concept. Verder wil ik aan de backend werken om de API voor de intake vragen werkend te krijgen. Die heb ik nu namelijk hardcoded erin staan.
 
 # Week 3
+## Feedback opdrachtgever
+1. Ik moet gaan kijken hoe ik het dashboard het beste kan gaan indelen.
+2. Ik moet kijken hoe de resultaten uit de intake omgezet kunnen worden in doelen.
+3. Design ziet er goed en clean uit dus daar kan ik mee verder.
+4. Goed om te bedenken hoe de navigatie zal zijn (misschien single page).
+5. Goed om de intake in 1 form te houden, in plaats van deze op te splitsen in meerdere.
 
 # Week 4 
 
