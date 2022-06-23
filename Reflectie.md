@@ -8,8 +8,10 @@ Wat ik van dit vak heb toe kunnen passen, is dat ik consistente en efficiënte H
 Bij dit vak heb ik veel geleerd over server side programmeren. Dit was heel waardevol en daarom heb ik dit ook toegepast bij de meesterproef. Zo worden al mijn pagina's server side gerenderd. Ik had graag nog een service worker toegevoegd, maar dit lag niet bovenaan mijn prioriteitenlijst en daarom ben ik er uiteindelijk niet aan toegekomen.
 
 # Browser Technologies
-
+Dit is een vak waarin ik veel heb geleerd, maar waarbij het plezier bij mij persoonlijk wat minder was. Toch heb ik geprobeerd een aantal principes van dit vak, waar mogelijk, toe te passen. Zo heb ik de core functionaliteit met semantische HTML op te bouwen. Ik heb gekeken naar het contrast van bepaalde interactieve elementen en heb ik gelet op leesbaarheid. Dit was uiteraard ook belangrijk vanwege onze doelgroep. Wel moet ik eerlijk zeggen dat ik bij de meesterproef mij vooral heb gefocust op de pleasurable laag. Ik had ook nog meer progressive enhancement kunnen toepassen en had ik nog meer kunnen letten op de toegankelijkheid van de browsers.
 
 # Real Time web
+Real Time web was een ontzettend leerzaam vak. Ik heb hier alleen niet de technologieën van gebruikt omdat dit gewoon niet nodig was in mijn concept voor de meesterproef. 
 
 # Human Centered Design
+Wat ik van dit vak heb toegepast, is dat ik de doelgroep en hun situatie redelijk goed heb onderzocht om erachter te komen wat de doelgroep nou echt nodig zou hebben. Verder heb ik add nonsense toegevoegd door het concept een beetje speels te maken met een tamagotchi, bestaande uit grappige illustraties.
