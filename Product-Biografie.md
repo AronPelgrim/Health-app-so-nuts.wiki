@@ -75,11 +75,14 @@ Ik wil de aankomende week een concept uitwerken die uniek is voor dit project en
 ## Concept + schetsen
 Na de design-review met Koop ben ik op een globaal concept gekomen. Ik wil een soort tamagotchi maken die steeds fitter of juist minder fit wordt, aan de hand van de doelen die de gebruiker voltooid. Hier worden de principes loss aversion en het endowment effect toegepast. Daardoor kan ik ervoor zorgen dat de gebruiker de app zal blijven gebruiken. Ik ben dus ook meteen een aantal schetsen gaan maken van deze tamagotchi.
 
-<img width="250" alt="image" src="https://user-images.githubusercontent.com/74137185/175361650-2a37c38f-47f2-4f2b-bcf8-62803113dfc6.png">
-<img width="250" alt="image" src="https://user-images.githubusercontent.com/74137185/175361646-43465171-e85b-49e6-8e8b-025fce6dd4b4.png">
-<img width="250" alt="image" src="https://user-images.githubusercontent.com/74137185/175361660-e7768547-67c8-4122-944f-c596adea9c67.png">
-<img width="250" alt="image" src="https://user-images.githubusercontent.com/74137185/175361653-8fca28f2-96e9-48ae-b23b-f409ae1a36ff.png">
-<img width="250" alt="image" src="https://user-images.githubusercontent.com/74137185/175361655-ff27ba1f-2146-469d-a644-81a56c28ec83.png">
+<img width="240" alt="image" src="https://user-images.githubusercontent.com/74137185/175361650-2a37c38f-47f2-4f2b-bcf8-62803113dfc6.png">
+<img width="240" alt="image" src="https://user-images.githubusercontent.com/74137185/175361646-43465171-e85b-49e6-8e8b-025fce6dd4b4.png">
+<img width="240" alt="image" src="https://user-images.githubusercontent.com/74137185/175361660-e7768547-67c8-4122-944f-c596adea9c67.png">
+<img width="240" alt="image" src="https://user-images.githubusercontent.com/74137185/175361653-8fca28f2-96e9-48ae-b23b-f409ae1a36ff.png">
+<img width="240" alt="image" src="https://user-images.githubusercontent.com/74137185/175361655-ff27ba1f-2146-469d-a644-81a56c28ec83.png">
+
+## Planning
+Ik ga de komende week snel beginnen aan het dashboard en eigenlijk alle stappen die na de intake komen. Tijdens het coachgesprek ben ik erachter gekomen dat, door onder andere wat vertraging van de API vanuit Chippr, ik eigenlijk iets te veel ben blijven hangen bij het intake gedeelte van de app. Er zijn nog maar twee weken te gaan en die ga ik gebruiken om de rest van de app te bouwen. Zodra dit klaar is wil ik een gebruikerstest uitvoeren om te kijken waar ik kan verbeteren.
 
 # Week 4 
 
