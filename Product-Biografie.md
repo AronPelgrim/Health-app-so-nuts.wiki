@@ -75,12 +75,11 @@ Ik wil de aankomende week een concept uitwerken die uniek is voor dit project en
 ## Concept + schetsen
 Na de design-review met Koop ben ik op een globaal concept gekomen. Ik wil een soort tamagotchi maken die steeds fitter of juist minder fit wordt, aan de hand van de doelen die de gebruiker voltooid. Hier worden de principes loss aversion en het endowment effect toegepast. Daardoor kan ik ervoor zorgen dat de gebruiker de app zal blijven gebruiken. Ik ben dus ook meteen een aantal schetsen gaan maken van deze tamagotchi.
 
-![characters_Tekengebied 1-04](https://user-images.githubusercontent.com/74137185/175361646-43465171-e85b-49e6-8e8b-025fce6dd4b4.png)
-![characters_Tekengebied 1 kopie-05](https://user-images.githubusercontent.com/74137185/175361650-2a37c38f-47f2-4f2b-bcf8-62803113dfc6.png)
-![characters_Tekengebied 1-01](https://user-images.githubusercontent.com/74137185/175361653-8fca28f2-96e9-48ae-b23b-f409ae1a36ff.png)
-![characters_Tekengebied 1-02](https://user-images.githubusercontent.com/74137185/175361655-ff27ba1f-2146-469d-a644-81a56c28ec83.png)
-![characters_Tekengebied 1-03](https://user-images.githubusercontent.com/74137185/175361660-e7768547-67c8-4122-944f-c596adea9c67.png)
-
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/74137185/175361650-2a37c38f-47f2-4f2b-bcf8-62803113dfc6.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/74137185/175361646-43465171-e85b-49e6-8e8b-025fce6dd4b4.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/74137185/175361660-e7768547-67c8-4122-944f-c596adea9c67.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/74137185/175361653-8fca28f2-96e9-48ae-b23b-f409ae1a36ff.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/74137185/175361655-ff27ba1f-2146-469d-a644-81a56c28ec83.png">
 
 # Week 4 
 
