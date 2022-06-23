@@ -7,4 +7,8 @@ Wat ik van dit vak heb toe kunnen passen, is dat ik consistente en efficiënte H
 
 # Progressive Web Apps
 
+# Browser Technologies
+
+# Real Time web
+
 # Human Centered Design
