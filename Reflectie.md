@@ -1,11 +1,5 @@
 # CSS to the rescue
->Je hebt geëxperimenteerd met voor jou nieuwe CSS-technieken.
-
->Je resultaat is een experimentele én aangename ervaring waarbij inhoud, vorm en interactie één geheel vormen.
-
->Je laat zien dat je de mogelijkheden en kracht van CSS begrijpt. In je code gebruik je CSS, HTML waar ze in uitblinken en combineer je de technieken zodat ze elkaar versterken.
-
->Je code bestaat uit vanilla CSS en HTML. Geen JS, pre-processors, libraries en frameworks en alleen ID’s en classes indien strikt noodzakelijk.
+Wat ik uit dit vak heb toegepast zijn voornamelijk de selectors die ik voor dit vak nog niet kende. Dit heeft het voor mij mogelijk gemaakt om hele specifieke details in de app te stylen. Verder heb ik tijdens dit project veel gebruikt gemaakt van ```Grid```, wat ik voor dit project maar een handjevol keren had gebruikt, maar nu echt van een grote meerwaarde was. Verder heb ik gebruik gemaakt van ```Custom Properties``` om het thema tijdens de intake te veranderen per onderwerp. Ook maak ik gebruik van meerdere animaties om vorm en interactie één geheel te laten vormen. Verder heb ik wel gebruikt gemaakt van ```classes``` en ```id's```. Ik had namelijk het idee dat ik de kracht van de selectors al redelijk door had en zo meer overzicht voor mezelf kon creëren. 
 
 # Web App from scratch
 >User Interface - you design, build and test the user interface by applying interface design principles.
